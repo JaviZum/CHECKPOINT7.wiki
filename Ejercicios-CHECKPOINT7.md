@@ -7,15 +7,15 @@ No importa el sistema operativo que utilicemos, pues como hemos dicho, sus únic
 
 El navegador entiende directamente el código que le introducimos, sin importarnos el trabajar en windows, linux, mac, etc; entre sus características también están:
 
--Lenguaje de programación orientado a objetos. Nos permite tratar cada objeto de forma “encapsulada”, permitiéndonos una mejor organización, tener código más ordenado y mayor facilidad para interpretarlo gracias a su sintáxis.
+-**Lenguaje de programación orientado a objetos**. Nos permite tratar cada objeto de forma “encapsulada”, permitiéndonos una mejor organización, tener código más ordenado y mayor facilidad para interpretarlo gracias a su sintáxis.
 
--Gran número de APis creadas para funciones tan habituales como pagos seguros en pasarelas, motores de búsqueda, redes sociales, etc…
+-**Gran número de APis creadas** para funciones tan habituales como pagos seguros en pasarelas, motores de búsqueda, redes sociales, etc…
 
--Cantidad ingente de librerías y de frameworks, que han ido enriqueciendo y haciendo más grande la figura de este lenguaje; facilitando el crear aplicaciones gracias a todo el trabajo de la comunidad programadora ha desarrollado previamente.
+-**Cantidad ingente de librerías y de frameworks**, que han ido enriqueciendo y haciendo más grande la figura de este lenguaje; facilitando el crear aplicaciones gracias a todo el trabajo de la comunidad programadora ha desarrollado previamente.
 
--Asincronía. Ya que se ejecuta de manera secuencial, y para superar ese cuello de botella en cuanto a velocidad de ejecución, permite lanzar varios procesos a la vez, permitiendo que esta multitarea compense esa desventaja inicial de la ejecución de código línea a línea.
+-**Asincronía**. Ya que se ejecuta de manera secuencial, y para superar ese cuello de botella en cuanto a velocidad de ejecución, permite lanzar varios procesos a la vez, permitiendo que esta multitarea compense esa desventaja inicial de la ejecución de código línea a línea.
 
--Amigable con bases de datos tanto SQL como no SQL.
+-**Amigable con bases de datos** tanto SQL como no SQL.
 
 # **¿Cuáles son algunos tipos de datos JS?**
 
