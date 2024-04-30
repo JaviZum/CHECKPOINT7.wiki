@@ -36,9 +36,9 @@ let tieneVacaciones = false; //se asigna Falso a tieneVacaciones
 if (esDiaLaboral && !tieneVacaciones) { //Si se cumple que es día laboral y
 console.log(“Debes ir a trabajar”); //que no es festivo, imprimirá en consola
 } else { // “Debes ir a trabajar”
-console.log(“¡Disfruta tus vacaciones!”); //De lo contrario entiende que son vaca-
-} //ciones, y nos muestra el mensaje
-//”Disfruta tus vacaciones!”
+console.log(“¡Disfruta tus vacaciones!”); //De lo contrario entiende que son vacaciones, y nos muestra el mensaje ”Disfruta tus vacaciones!”
+}
+
 
 -Nulos. Pueden existir momentos en los cuales necesitamos que el valor asignado a una variable, sea nulo. Para ello contamos con este tipo de dato.
 
@@ -47,31 +47,30 @@ let valorNulo = null;
 -Indefinidos. Es un dato que nos va a dar habitualmente cuando llamamos a un contenido que todavía no ha sido asignado. En tal caso, la respuesta a la hora de consultar su valor sera “Undefined”.
 
 let x; //Creamos x, pero no le hemos asignado ningún valor.
-console.log(x); // Output: undefined //Al tratar de mostrar el valor de x en consola, nos
-//indica que no se ha definido ningún valor para x.
+console.log(x); // Output: undefined //Al tratar de mostrar el valor de x en consola, nos indica que no se ha definido ningún valor para x.
 
 -Objetos. Son un grupo de datos o funciones encapsulados dentro de un conjunto. Este conjunto funciona como un todo, aunque a pesar de ello podemos extraer partes de ese objeto de forma individual. Es uno de los datos más versátiles de JavaScript.
 De éste viene su calificativo de Programación Orientada a Objetos.
 Como muestra, una aplicación que estoy creando de ligue para el barrio:
 
 let persona = {
-nombre: ‘MariLoli’, //Defino el objeto persona, en el que añado su nombre, edad,
-edad: 30, //y si esta casada o no.
+nombre: ‘MariLoli’, //Defino el objeto persona, en el que añado su nombre, edad, y si esta casada o no.
+edad: 30, 
 estadoMarital: false
 };
 
 -Funciones. Un bloque de código, con sus variables, que al ser llamado se ejecuta y nos devuelve un resultado.
 
-function sumar(a, b) { //Esta función nos sumará 2 números a y b, y nos devolverá
-return a + b; //la suma de ambos.
+function sumar(a, b) { //Esta función nos sumará 2 números a y b, y nos devolverá la suma de ambos.
+return a + b; 
 }
 
 -Símbolos. Tipología de dato única e inmutable. Además a la hora de mostrar en pantalla van precedidos por el identificador Symbol, lo cual puede ser útil por ejemplo para establecer marcas en un código y utilizarlo para depurado del mismo.
 
 const id = Symbol(‘identificador único’); //Asignamos a id el nombre identificador único.
 console.log(id); // Output: Symbol(identificador único) //Lo mostramos en pantalla.
-//Nótese que antes del identificador nos muestra la
-//etiqueta Symbol.
+//Nótese que antes del identificador nos muestra la etiqueta Symbol.
+
 
 -Matrices. Conjunto de una serie de datos, caracterizados por estar envueltos por sendos corchetes, separados por comas.
 let array = [“rojo”, “verde”, “azul”];
@@ -101,39 +100,30 @@ length: Cuenta los caracteres que conforman el string, y nos da el número total
 Muy útil para innumerables tareas, como pudiera ser en un editor de texto conocer el número total de caracteres.
 
 const cadena = “Hola mundo”;
-console.log(cadena.length); //Nos dará el número total de caracteres (incluidos espacios
-//en blanco) que conforman la constante cadena. (10)
+console.log(cadena.length); //Nos dará el número total de caracteres (incluidos espacios en blanco) que conforman la constante cadena. (10)
 
 charAt: Nos devuelve el caracter que está en una posición determinada dentro de la cadena de caracteres a la que hagamos referencia. Hay que tener en cuenta que la posición 0 nos indica el primer caracter de la cadena.
 
 const cadena = “Hola mundo”;
-console.log(cadena.charAt(1)); //Nos va a devolver el caracter “o”, que es el que ocupa la
-//posición 1 en el string “Hola mundo”..
+console.log(cadena.charAt(1)); //Nos va a devolver el caracter “o”, que es el que ocupa la posición 1 en el string “Hola mundo”..
 
 indexOf: Nos devuelve la posición en la que se encuentra la cadena que le hemos introducido y que estamos buscando. Útil en editores de texto para buscar un contenido determinado.
 
 const cadena = “Hola mundo”;
-console.log(cadena.indexOf(“mundo”)); //Buscamos la cadena mundo. A través de este recurso
-//nos indica que mundo figura en la posición 5. Siempre
-//hay que tener en cuenta que partimos del índice 0.
+console.log(cadena.indexOf(“mundo”)); //Buscamos la cadena mundo. A través de este recurso nos indica que mundo figura en la posición 5. Siempre hay que tener en cuenta que partimos del índice 0.
 
 substring: Nos devolverá el resto de la cadena a partir de una posición que le indiquemos.
 
 const cadena = “Hola mundo”;
-console.log(cadena.substring(5)); //Nos devuelve el string que alberga cadena
-//a partir de la posición 5. “mundo”.
+console.log(cadena.substring(5)); //Nos devuelve el string que alberga cadena a partir de la posición 5. “mundo”.
 
 slice: Un método muy versátil y potente. Nos devuelve la cadena de caracteres a partir del punto que le indiquemos. También podríamos indicarle un punto de inicio y un punto final para que nos muestre el texto que hay en ese intervalo. Podemos también jugar con puntos finales negativos, indicándole así al recurso que iniciará el conteo por el final; se acompaña ejemplo..
 
 const cadena = “Hola mundo”;
-console.log(cadena.slice(5)); //Nos muestra el contenido de la const cadena
-//a partir de la posición 5. “mundo”.
+console.log(cadena.slice(5)); //Nos muestra el contenido de la const cadena a partir de la posición 5. “mundo”.
 
 const cadena = “Hola mundo”;
-console.log(cadena.slice(2, -2)); //Nos muestra el contenido de la cadena comprendido entre
-//la posición inicial 2, y la posición final -2. “la mun”.
-//Hay que tener en cuenta que el índice -1 corresponde
-//siempre con el último carácter de la cadena.
+console.log(cadena.slice(2, -2)); //Nos muestra el contenido de la cadena comprendido entre la posición inicial 2, y la posición final -2. “la mun”. Hay que tener en cuenta que el índice -1 corresponde siempre con el último carácter de la cadena.
 
 to UpperCase: Convierte toda la cadena a mayúsculas.
 
@@ -148,22 +138,17 @@ console.log(cadena.toLowerCase()); //Nos convierte cadena a minúsculas. “hola
 trim: Le limpia la paja a un texto, eliminando todos los espacios vacíos que no tengan sentido en la cadena de caracteres.
 
 const cadena = “ Hola mundo “;
-console.log(cadena.trim()); //Elimina los espacios vacíos previos a Hola así como también
-//los espacios vacíos tras mundo. “Hola mundo”.
+console.log(cadena.trim()); //Elimina los espacios vacíos previos a Hola así como también los espacios vacíos tras mundo. “Hola mundo”.
 
 replace: Sustituye una cadena de caracteres por otra que le indiquemos.
 
 const cadena = “Hola mundo”;
-console.log(cadena.replace(“mundo”, “amigo”)); //Cambiamos “mundo” por “amigo”. La
-//cadena resultante que nos dará la consola será:
-//”Hola amigo”.
+console.log(cadena.replace(“mundo”, “amigo”)); //Cambiamos “mundo” por “amigo”. La cadena resultante que nos dará la consola será: ”Hola amigo”.
 
 split: Divide el contenido de cadena, utilizando como divisor el caracter que le incluyamos en el argumento (colocado entre comillas y paréntesis). Podría ser útil para separar frases separadas por puntos, segregar clave-objeto de diccionarios, etc.
 
 const cadena = “Hola,mundo”;
-console.log(cadena.split(“,”)); //Le adjuntamos el separador “,” y a partir de ahí, nos dividirá
-//el texto cada vez que encuentre una coma. Así, el resultado
-//será: [“Hola”, “mundo”]
+console.log(cadena.split(“,”)); //Le adjuntamos el separador “,” y a partir de ahí, nos dividirá el texto cada vez que encuentre una coma. Así, el resultado será: [“Hola”, “mundo”]
 
 **¿Qué es un condicional?**
 
@@ -178,17 +163,15 @@ let edad = 86; //Establecemos un valor para el concepto edad.
 if (edad < 18) { //Primer condicional. Si (if) la edad es mejor de 18, ejecutará el código que acompaña seguidamente, e imprimirá.
 console.log(“Eres una persona menor de edad (niñ@ o joven)”); //“Eres una persona menor de edad (niñ@ o joven)”
 }
-else if (edad >= 18 && edad < 65) { //En caso de que (else if) no se cumpla la anterior condición, saltará a esta línea. Si se cumple que edad está comprendida
-console.log(“Eres una persona de mediana de edad (Adulta)”); //entre 18 y 65 años, se //ejecutará el código que le sigue, imprimiendo en pantalla
-} //“Eres una persona de mediana de edad (Adulta)”
+else if (edad >= 18 && edad < 65) { //En caso de que (else if) no se cumpla la anterior condición, saltará a esta línea. Si se cumple que edad está comprendida entre 18 y 65 años, se ejecutará el código que le sigue, imprimiendo en pantalla “Eres una persona de mediana de edad (Adulta)”
+console.log(“Eres una persona de mediana de edad (Adulta)”); 
+} 
 
 else {
-console.log(“Eres una persona mayor”); //Si ninguna de los condicionales anteriores se cumplen, este último else ejecutará el código
-//que tenga inmediatamente después de él. Por ello imprimirá:
-//“Eres una persona mayor”.
-}
+console.log(“Eres una persona mayor”);
+} //Si ninguna de los condicionales anteriores se cumplen, este último else ejecutará el código que tenga inmediatamente después de él. Por ello imprimirá: “Eres una persona mayor”.
 
-Qué es un operador ternario?
+**Qué es un operador ternario?**
 
 Es una forma especial de declarar un condicional, en el cual están incluidas tanto la condición, como las opciones de que ésta sea verdadera o falsa con sus respectivas ejecuciones de código en cada una de ellas.
 
@@ -200,8 +183,7 @@ Un ejemplo sería este:
 
 const edad = 20;
 const mensaje = edad >= 18 ? “Eres mayor de edad” : “Eres menor de edad”;
-//La constante mensaje tomará el valor que resulte de evaluar si edad es mayor o igual a 20.
-//En este caso, mensaje almacenará “Eres mayor de edad”
+//La constante mensaje tomará el valor que resulte de evaluar si edad es mayor o igual a 20. En este caso, mensaje almacenará “Eres mayor de edad”
 console.log(mensaje); // Muestra “Eres mayor de edad”
 
 Tiene la ventaja que, en una sola línea y de un vistazo, se puede interpretar la labor que hace, ahorrándo código, resultando sumamente legible, conciso y útil.
@@ -210,24 +192,22 @@ Se pueden concatenar más condicionales, pero a medida que vayamos alargando la 
 
 let edad = 8;
 var mensaje = edad>=20 ? “Tienes 20 ó más años” : (edad >=10 ? “Tienes entre 19 y 10 años” : “Tienes menos de 10 años”);
-//Hace una primera evaluación de la edad, como 8 < 20, pasa al
-//siguiente condicional, pero como no se cumple 8 <=10, pasa a
-//asignar a mensaje el texto “Tienes menos de 10 años”.
+//Hace una primera evaluación de la edad, como 8 < 20, pasa al siguiente condicional, pero como no se cumple 8 <=10, pasa a asignar a mensaje el texto “Tienes menos de 10 años”.
 console.log(mensaje); //Muestra el mensaje “Tienes menos de 10 años”
 
 **¿Cuál es la diferencia entre una declaración de función y una expresión de función?**
 
 Se le llama expresión de función cuando definimos una función como una asignación de una variable, un argumento de función o como parte de una expresión más amplia.
 
-const resta = function(a, b) { // Esta expresión de función viene definida por
-return a - b; //estar siendo asignada a la constante resta.
+const resta = function(a, b) { // Esta expresión de función viene definida por estar siendo asignada a la constante resta.
+return a - b; 
 };
 
 Declaracion de función: Siempre que se inicia la creación de la función con function seguida de un nombre y unos argumentos. Significará además que la función creada podrá ser invocada incluso antes de que se defina en el código, algo que con una expresión de función nos generaría un error.
 
-function suma(a, b) { //Se cumple que creamos la función con function, seguida de
-return a + b; //un nombre, y unos argumentos. que nos devolverá en este caso
-} ambos argumentos sumados.
+function suma(a, b) { //Se cumple que creamos la función con function, seguida de un nombre, y unos argumentos. que nos devolverá en este caso ambos argumentos sumados.
+return a + b; 
+} 
 
 Las diferencias son esencialmente:
 
@@ -250,9 +230,8 @@ Este ejemplo ilustraría lo que estamos comentando:
 
 //Estamos introduciendo código en el navegador en el contexto de ámbito global, sin ejecutar ningún tipo de función, y haciendo referencia a this.
 
-console.log(this === window); //Nos da como resultado True, haciendo ver que this, en ese
-//entorno, equivale/es igual a la propia ventana/navegador
-//en el que estamos trabajando.
+console.log(this === window); //Nos da como resultado True, haciendo ver que this, en ese entorno, equivale/es igual a la propia ventana/navegador en el que estamos trabajando.
+
 
 This es un camaleón cuyo color/significado/valor va a depender siempre del entorno que le rodee en el momento en que se le llama.
 
