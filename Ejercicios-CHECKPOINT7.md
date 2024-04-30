@@ -21,9 +21,9 @@ El navegador entiende directamente el código que le introducimos, sin importarn
 
 -Numéricos. Ya sean números enteros o decimales, todo lo relacionado con los números se alojarán en este tipo de datos.
 
-~~~let numero = 12345;~~~
+'let numero = 12345;'
 
-~~~var deci = 13,47;~~~
+'var deci = 13,47;'
 
 -Cadena. Almacena caracteres en su interior; puede estar compuesto por caracteres o números, pero siempre dentro de una cadena de texto o string.
 "let string = “hola que tal”;"
