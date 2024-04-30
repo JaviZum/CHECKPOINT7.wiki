@@ -21,17 +21,18 @@ El navegador entiende directamente el código que le introducimos, sin importarn
 
 -Numéricos. Ya sean números enteros o decimales, todo lo relacionado con los números se alojarán en este tipo de datos.
 
-let numero = 12345;
-var deci = 13,47;
+"let numero = 12345;"
+
+"var deci = 13,47;"
 
 -Cadena. Almacena caracteres en su interior; puede estar compuesto por caracteres o números, pero siempre dentro de una cadena de texto o string.
-let string = “hola que tal”;
+"let string = “hola que tal”;"
 
 -Booleanos.Sólo pueden albergar uno de los dos valores: Verdadero o Falso.
 Si la función, variable, sentencia, condicional, etc se cumple es True, de lo contrario el valor es False.
 
-let esDiaLaboral = true; //se asigna el valor Verdadero a esDiaLaboral
-let tieneVacaciones = false; //se asigna Falso a tieneVacaciones
+"let esDiaLaboral = true;" //se asigna el valor Verdadero a esDiaLaboral
+"let tieneVacaciones = false;" //se asigna Falso a tieneVacaciones
 
 if (esDiaLaboral && !tieneVacaciones) { //Si se cumple que es día laboral y que no es festivo, imprimirá en consola, de lo contrario entiende que son vacaciones, y nos muestra el mensaje ”Disfruta tus vacaciones!”
 console.log(“Debes ir a trabajar”); 
