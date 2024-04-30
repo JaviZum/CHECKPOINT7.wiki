@@ -35,13 +35,12 @@ Si la función, variable, sentencia, condicional, etc se cumple es True, de lo c
 `let esDiaLaboral = true;` #Se asigna el valor Verdadero a esDiaLaboral.
 `let tieneVacaciones = false;` #Se asigna Falso a tieneVacaciones.
 
-`if (esDiaLaboral && !tieneVacaciones) {` ##Si se cumple que es día laboral y que no es festivo, 
-#imprimirá en consola, de lo contrario entiende que son vacaciones, y nos muestra el mensaje 
-#”Disfruta tus vacaciones!”
+`if (esDiaLaboral && !tieneVacaciones) {` #Si se cumple que es día laboral y que no es festivo, 
+imprimirá en consola, de lo contrario entiende que son vacaciones, y nos muestra el mensaje ”Disfruta tus vacaciones!”.
 `console.log(“Debes ir a trabajar”);` 
- } else { # “Debes ir a trabajar”
- console.log(“¡Disfruta tus vacaciones!”); 
- }
+`} else { # “Debes ir a trabajar”`
+`console.log(“¡Disfruta tus vacaciones!”);` 
+`}`
 
 
 * -Nulos. Pueden existir momentos en los cuales necesitamos que el valor asignado a una variable, sea nulo. Para ello contamos con este tipo de dato.
