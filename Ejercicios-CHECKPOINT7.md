@@ -35,35 +35,35 @@ Si la función, variable, sentencia, condicional, etc se cumple es True, de lo c
 `let esDiaLaboral = true;` #Se asigna el valor Verdadero a esDiaLaboral.
 `let tieneVacaciones = false;` #Se asigna Falso a tieneVacaciones.
 
-`if (esDiaLaboral && !tieneVacaciones) {` //Si se cumple que es día laboral y que no es festivo, 
-imprimirá en consola, de lo contrario entiende que son vacaciones, y nos muestra el mensaje 
-”Disfruta tus vacaciones!”
+`if (esDiaLaboral && !tieneVacaciones) {` ##Si se cumple que es día laboral y que no es festivo, 
+#imprimirá en consola, de lo contrario entiende que son vacaciones, y nos muestra el mensaje 
+#”Disfruta tus vacaciones!”
 `console.log(“Debes ir a trabajar”);` 
- } else { // “Debes ir a trabajar”
+ } else { # “Debes ir a trabajar”
  console.log(“¡Disfruta tus vacaciones!”); 
  }
 
 
 * -Nulos. Pueden existir momentos en los cuales necesitamos que el valor asignado a una variable, sea nulo. Para ello contamos con este tipo de dato.
 
- let valorNulo = null;
+`let valorNulo = null;`
 
 * -Indefinidos. Es un dato que nos va a dar habitualmente cuando llamamos a un contenido que todavía no ha sido asignado. En tal caso, la respuesta a la hora de consultar su valor sera “Undefined”.
 
- let x; //Creamos x, pero no le hemos asignado ningún valor.
- console.log(x); // Output: undefined //Al tratar de mostrar el valor de x en consola, nos indica 
- que no se ha definido ningún valor para x.
+let x; #Creamos x, pero no le hemos asignado ningún valor.
+console.log(x); # Output: undefined. Al tratar de mostrar el valor de x en consola, nos indica 
+#que no se ha definido ningún valor para x.
 
 * -Objetos. Son un grupo de datos o funciones encapsulados dentro de un conjunto. Este conjunto funciona como un todo, aunque a pesar de ello podemos extraer partes de ese objeto de forma individual. Es uno de los datos más versátiles de JavaScript.
 De éste viene su calificativo de Programación Orientada a Objetos.
 Como muestra, una aplicación que estoy creando de ligue para el barrio:
 
- let persona = {
- nombre: ‘MariLoli’, //Defino el objeto persona, en el que añado su nombre, edad, y si esta casada 
- o no.
- edad: 30, 
+`let persona = {`
+`nombre: ‘MariLoli’,` #Defino el objeto persona, en el que añado su nombre, edad, y si esta casada 
+ #o no.
+ `edad: 30, 
  estadoMarital: false
- };
+ };`
 
 * -Funciones. Un bloque de código, con sus variables, que al ser llamado se ejecuta y nos devuelve un resultado.
 
