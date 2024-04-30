@@ -32,8 +32,8 @@ El navegador entiende directamente el código que le introducimos, sin importarn
 * -Booleanos.Sólo pueden albergar uno de los dos valores: Verdadero o Falso.
 Si la función, variable, sentencia, condicional, etc se cumple es True, de lo contrario el valor es False.
 
-`let esDiaLaboral = true;` //se asigna el valor Verdadero a esDiaLaboral
-`let tieneVacaciones = false;` //se asigna Falso a tieneVacaciones
+`let esDiaLaboral = true;` #Se asigna el valor Verdadero a esDiaLaboral.
+`let tieneVacaciones = false;` #Se asigna Falso a tieneVacaciones.
 
 `if (esDiaLaboral && !tieneVacaciones) {` //Si se cumple que es día laboral y que no es festivo, 
 imprimirá en consola, de lo contrario entiende que son vacaciones, y nos muestra el mensaje 
