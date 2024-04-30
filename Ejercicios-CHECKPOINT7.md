@@ -19,16 +19,16 @@ El navegador entiende directamente el código que le introducimos, sin importarn
 
 # **¿Cuáles son algunos tipos de datos JS?**
 
--Numéricos. Ya sean números enteros o decimales, todo lo relacionado con los números se alojarán en este tipo de datos.
+* -Numéricos. Ya sean números enteros o decimales, todo lo relacionado con los números se alojarán en este tipo de datos.
 
 'let numero = 12345;'
 
 'var deci = 13,47;'
 
--Cadena. Almacena caracteres en su interior; puede estar compuesto por caracteres o números, pero siempre dentro de una cadena de texto o string.
+* -Cadena. Almacena caracteres en su interior; puede estar compuesto por caracteres o números, pero siempre dentro de una cadena de texto o string.
 "let string = “hola que tal”;"
 
--Booleanos.Sólo pueden albergar uno de los dos valores: Verdadero o Falso.
+* -Booleanos.Sólo pueden albergar uno de los dos valores: Verdadero o Falso.
 Si la función, variable, sentencia, condicional, etc se cumple es True, de lo contrario el valor es False.
 
 "let esDiaLaboral = true;" //se asigna el valor Verdadero a esDiaLaboral
@@ -41,16 +41,16 @@ console.log(“¡Disfruta tus vacaciones!”);
 }
 
 
--Nulos. Pueden existir momentos en los cuales necesitamos que el valor asignado a una variable, sea nulo. Para ello contamos con este tipo de dato.
+* -Nulos. Pueden existir momentos en los cuales necesitamos que el valor asignado a una variable, sea nulo. Para ello contamos con este tipo de dato.
 
 let valorNulo = null;
 
--Indefinidos. Es un dato que nos va a dar habitualmente cuando llamamos a un contenido que todavía no ha sido asignado. En tal caso, la respuesta a la hora de consultar su valor sera “Undefined”.
+* -Indefinidos. Es un dato que nos va a dar habitualmente cuando llamamos a un contenido que todavía no ha sido asignado. En tal caso, la respuesta a la hora de consultar su valor sera “Undefined”.
 
 let x; //Creamos x, pero no le hemos asignado ningún valor.
 console.log(x); // Output: undefined //Al tratar de mostrar el valor de x en consola, nos indica que no se ha definido ningún valor para x.
 
--Objetos. Son un grupo de datos o funciones encapsulados dentro de un conjunto. Este conjunto funciona como un todo, aunque a pesar de ello podemos extraer partes de ese objeto de forma individual. Es uno de los datos más versátiles de JavaScript.
+* -Objetos. Son un grupo de datos o funciones encapsulados dentro de un conjunto. Este conjunto funciona como un todo, aunque a pesar de ello podemos extraer partes de ese objeto de forma individual. Es uno de los datos más versátiles de JavaScript.
 De éste viene su calificativo de Programación Orientada a Objetos.
 Como muestra, una aplicación que estoy creando de ligue para el barrio:
 
@@ -60,20 +60,20 @@ edad: 30,
 estadoMarital: false
 };
 
--Funciones. Un bloque de código, con sus variables, que al ser llamado se ejecuta y nos devuelve un resultado.
+* -Funciones. Un bloque de código, con sus variables, que al ser llamado se ejecuta y nos devuelve un resultado.
 
 function sumar(a, b) { //Esta función nos sumará 2 números a y b, y nos devolverá la suma de ambos.
 return a + b; 
 }
 
--Símbolos. Tipología de dato única e inmutable. Además a la hora de mostrar en pantalla van precedidos por el identificador Symbol, lo cual puede ser útil por ejemplo para establecer marcas en un código y utilizarlo para depurado del mismo.
+* -Símbolos. Tipología de dato única e inmutable. Además a la hora de mostrar en pantalla van precedidos por el identificador Symbol, lo cual puede ser útil por ejemplo para establecer marcas en un código y utilizarlo para depurado del mismo.
 
 const id = Symbol(‘identificador único’); //Asignamos a id el nombre identificador único.
 console.log(id); // Output: Symbol(identificador único) //Lo mostramos en pantalla.
 //Nótese que antes del identificador nos muestra la etiqueta Symbol.
 
 
--Matrices. Conjunto de una serie de datos, caracterizados por estar envueltos por sendos corchetes, separados por comas.
+* -Matrices. Conjunto de una serie de datos, caracterizados por estar envueltos por sendos corchetes, separados por comas.
 let array = [“rojo”, “verde”, “azul”];
 
 No tiene porqué ser un conjunto de textos, sino que también podríamos verlo así:
