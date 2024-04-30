@@ -21,9 +21,9 @@ El navegador entiende directamente el código que le introducimos, sin importarn
 
 * -Numéricos. Ya sean números enteros o decimales, todo lo relacionado con los números se alojarán en este tipo de datos.
 
-'let numero = 12345;'
+ 'let numero = 12345;'
 
-'var deci = 13,47;'
+ 'var deci = 13,47;'
 
 * -Cadena. Almacena caracteres en su interior; puede estar compuesto por caracteres o números, pero siempre dentro de una cadena de texto o string.
 "let string = “hola que tal”;"
@@ -31,60 +31,66 @@ El navegador entiende directamente el código que le introducimos, sin importarn
 * -Booleanos.Sólo pueden albergar uno de los dos valores: Verdadero o Falso.
 Si la función, variable, sentencia, condicional, etc se cumple es True, de lo contrario el valor es False.
 
-"let esDiaLaboral = true;" //se asigna el valor Verdadero a esDiaLaboral
-"let tieneVacaciones = false;" //se asigna Falso a tieneVacaciones
+ "let esDiaLaboral = true;" //se asigna el valor Verdadero a esDiaLaboral
+ "let tieneVacaciones = false;" //se asigna Falso a tieneVacaciones
 
-if (esDiaLaboral && !tieneVacaciones) { //Si se cumple que es día laboral y que no es festivo, imprimirá en consola, de lo contrario entiende que son vacaciones, y nos muestra el mensaje ”Disfruta tus vacaciones!”
-console.log(“Debes ir a trabajar”); 
-} else { // “Debes ir a trabajar”
-console.log(“¡Disfruta tus vacaciones!”); 
-}
+ if (esDiaLaboral && !tieneVacaciones) { //Si se cumple que es día laboral y que no es festivo, 
+ imprimirá en consola, de lo contrario entiende que son vacaciones, y nos muestra el mensaje 
+ ”Disfruta tus vacaciones!”
+ console.log(“Debes ir a trabajar”); 
+ } else { // “Debes ir a trabajar”
+ console.log(“¡Disfruta tus vacaciones!”); 
+ }
 
 
 * -Nulos. Pueden existir momentos en los cuales necesitamos que el valor asignado a una variable, sea nulo. Para ello contamos con este tipo de dato.
 
-let valorNulo = null;
+ let valorNulo = null;
 
 * -Indefinidos. Es un dato que nos va a dar habitualmente cuando llamamos a un contenido que todavía no ha sido asignado. En tal caso, la respuesta a la hora de consultar su valor sera “Undefined”.
 
-let x; //Creamos x, pero no le hemos asignado ningún valor.
-console.log(x); // Output: undefined //Al tratar de mostrar el valor de x en consola, nos indica que no se ha definido ningún valor para x.
+ let x; //Creamos x, pero no le hemos asignado ningún valor.
+ console.log(x); // Output: undefined //Al tratar de mostrar el valor de x en consola, nos indica 
+ que no se ha definido ningún valor para x.
 
 * -Objetos. Son un grupo de datos o funciones encapsulados dentro de un conjunto. Este conjunto funciona como un todo, aunque a pesar de ello podemos extraer partes de ese objeto de forma individual. Es uno de los datos más versátiles de JavaScript.
 De éste viene su calificativo de Programación Orientada a Objetos.
 Como muestra, una aplicación que estoy creando de ligue para el barrio:
 
-let persona = {
-nombre: ‘MariLoli’, //Defino el objeto persona, en el que añado su nombre, edad, y si esta casada o no.
-edad: 30, 
-estadoMarital: false
-};
+ let persona = {
+ nombre: ‘MariLoli’, //Defino el objeto persona, en el que añado su nombre, edad, y si esta casada 
+ o no.
+ edad: 30, 
+ estadoMarital: false
+ };
 
 * -Funciones. Un bloque de código, con sus variables, que al ser llamado se ejecuta y nos devuelve un resultado.
 
-function sumar(a, b) { //Esta función nos sumará 2 números a y b, y nos devolverá la suma de ambos.
-return a + b; 
-}
+ function sumar(a, b) { //Esta función nos sumará 2 números a y b, y nos devolverá la suma de 
+ ambos.
+ return a + b; 
+ }
 
 * -Símbolos. Tipología de dato única e inmutable. Además a la hora de mostrar en pantalla van precedidos por el identificador Symbol, lo cual puede ser útil por ejemplo para establecer marcas en un código y utilizarlo para depurado del mismo.
 
-const id = Symbol(‘identificador único’); //Asignamos a id el nombre identificador único.
-console.log(id); // Output: Symbol(identificador único) //Lo mostramos en pantalla.
-//Nótese que antes del identificador nos muestra la etiqueta Symbol.
+ const id = Symbol(‘identificador único’); //Asignamos a id el nombre identificador único.
+ console.log(id); // Output: Symbol(identificador único) //Lo mostramos en pantalla. Nótese que 
+ antes del identificador nos muestra la etiqueta Symbol.
 
 
 * -Matrices. Conjunto de una serie de datos, caracterizados por estar envueltos por sendos corchetes, separados por comas.
 let array = [“rojo”, “verde”, “azul”];
 
-No tiene porqué ser un conjunto de textos, sino que también podríamos verlo así:
-let array2 = [12, 36, 97];
+ No tiene porqué ser un conjunto de textos, sino que también podríamos verlo así:
+ let array2 = [12, 36, 97];
 
-A tener en cuenta siempre que, debido a la flexibilidad del propio lenguaje Javascript, el dato asignado puede variar con el tiempo, pasando de un string a un numérico, o un booleano.
-Sirva el siguiente ejemplo como muestra:
+ A tener en cuenta siempre que, debido a la flexibilidad del propio lenguaje Javascript, el dato 
+ asignado puede variar con el tiempo, pasando de un string a un numérico, o un booleano.
+ Sirva el siguiente ejemplo como muestra:
 
-let x = “hola que hase”;
-let x = 3.141592653;
-let x = True;
+ let x = “hola que hase”;
+ let x = 3.141592653;
+ let x = True;
 
 # **¿Cuáles son las tres funciones de String en JS?**
 
