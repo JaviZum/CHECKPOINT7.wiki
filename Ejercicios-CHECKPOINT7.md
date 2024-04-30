@@ -57,40 +57,38 @@ console.log(x); # Output: undefined. Al tratar de mostrar el valor de x en conso
 De éste viene su calificativo de Programación Orientada a Objetos.
 Como muestra, una aplicación que estoy creando de ligue para el barrio:
 
-`let persona = {`
-`nombre: ‘MariLoli’,` #Defino el objeto persona, en el que añado su nombre, edad, y si esta casada 
- #o no.
- `edad: 30, 
- estadoMarital: false
- };`
+```let persona = {
+nombre: ‘MariLoli’, #Defino el objeto persona, en el que añado su nombre, edad, y si esta casada o no.
+edad: 30,
+estadoMarital: false
+};```
 
 * -Funciones. Un bloque de código, con sus variables, que al ser llamado se ejecuta y nos devuelve un resultado.
 
- function sumar(a, b) { //Esta función nos sumará 2 números a y b, y nos devolverá la suma de 
+ function sumar(a, b) { #Esta función nos sumará 2 números a y b, y nos devolverá la suma de 
  ambos.
  return a + b; 
  }
 
 * -Símbolos. Tipología de dato única e inmutable. Además a la hora de mostrar en pantalla van precedidos por el identificador Symbol, lo cual puede ser útil por ejemplo para establecer marcas en un código y utilizarlo para depurado del mismo.
 
- const id = Symbol(‘identificador único’); //Asignamos a id el nombre identificador único.
- console.log(id); // Output: Symbol(identificador único) //Lo mostramos en pantalla. Nótese que 
- antes del identificador nos muestra la etiqueta Symbol.
+`const id = Symbol(‘identificador único’);` #Asignamos a id el nombre identificador único.
+`console.log(id);` 
+`Output: Symbol(identificador único)` #Lo mostramos en pantalla. Nótese que antes del identificador nos muestra la etiqueta Symbol.
 
 
 * -Matrices. Conjunto de una serie de datos, caracterizados por estar envueltos por sendos corchetes, separados por comas.
 let array = [“rojo”, “verde”, “azul”];
 
- No tiene porqué ser un conjunto de textos, sino que también podríamos verlo así:
- let array2 = [12, 36, 97];
+No tiene porqué ser un conjunto de textos, sino que también podríamos verlo así:
+let array2 = [12, 36, 97];
 
- A tener en cuenta siempre que, debido a la flexibilidad del propio lenguaje Javascript, el dato 
- asignado puede variar con el tiempo, pasando de un string a un numérico, o un booleano.
- Sirva el siguiente ejemplo como muestra:
+A tener en cuenta siempre que, debido a la flexibilidad del propio lenguaje Javascript, el dato  asignado puede variar con el tiempo, pasando de un string a un numérico, o un booleano.
+Sirva el siguiente ejemplo como muestra:
 
- let x = “hola que hase”;
- let x = 3.141592653;
- let x = True;
+```let x = “hola que hase”;
+let x = 3.141592653;
+let x = True;```
 
 # **¿Cuáles son las tres funciones de String en JS?**
 
