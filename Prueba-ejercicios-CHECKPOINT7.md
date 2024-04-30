@@ -1,6 +1,6 @@
-CHECKPOINT 7
+# **CHECKPOINT 7**
 
-¿Qué diferencia a Javascript de cualquier otro lenguaje de programación?
+**¿Qué diferencia a Javascript de cualquier otro lenguaje de programación?**
 
 Es el único lenguaje de programación que nos permite programar directamente en el cliente web del navegador. Se dice que utiliza un lenguaje interpretado. Quiere decir esto que se va ejecutando el código a medida que se va introduciendo, sin necesidad de programas para compilar el código y hacerlo ejecutable.
 No importa el sistema operativo que utilicemos, pues como hemos dicho, sus únicas necesidades son una conexión a internet y el propio navegador.
@@ -86,7 +86,7 @@ let x = “hola que hase”;
 let x = 3.141592653;
 let x = True;
 
-¿Cuáles son las tres funciones de String en JS?
+**¿Cuáles son las tres funciones de String en JS?**
 
 Las funciones de String se refiere a todas aquellas funciones o métodos que están relacionados con la modificación de cadenas de caracteres en la programación.
 Así, existirán funciones que nos permitan conocer la longitud de la cadena de caracteres, añadir texto, repetirlo, tomar parte de ese texto, dividirlo, modificarlo en general en todos sus aspectos.
@@ -165,7 +165,7 @@ console.log(cadena.split(“,”)); //Le adjuntamos el separador “,” y a par
 //el texto cada vez que encuentre una coma. Así, el resultado
 //será: [“Hola”, “mundo”]
 
-¿Qué es un condicional?
+**¿Qué es un condicional?**
 
 Un condicional es una herramienta que nos permite la programación, para elegir/seleccionar entre diferentes opciones según se cumplan una serie de condiciones que nosotros habremos de indicar.
 
@@ -215,7 +215,7 @@ var mensaje = edad>=20 ? “Tienes 20 ó más años” : (edad >=10 ? “Tienes 
 //asignar a mensaje el texto “Tienes menos de 10 años”.
 console.log(mensaje); //Muestra el mensaje “Tienes menos de 10 años”
 
-¿Cuál es la diferencia entre una declaración de función y una expresión de función?
+**¿Cuál es la diferencia entre una declaración de función y una expresión de función?**
 
 Se le llama expresión de función cuando definimos una función como una asignación de una variable, un argumento de función o como parte de una expresión más amplia.
 
@@ -237,7 +237,7 @@ Expresión de función: Definición variable/constante = argumento de función /
 
 -Como trata la ejecución del programa la forma preferente a la declaración de función (sin ni siquiera haber sido definida), respecto a la expresión de función.
 
-¿Qué es la palabra clave “this” en JS?
+**¿Qué es la palabra clave “this” en JS?**
 
 Para entender bien this hay que tener en cuenta el contexto en el cual se está utilizando; un concepto que hasta ahora no le habíamos dado la importancia que merece, pues éste es imprescindible para entender bien a this.
 
