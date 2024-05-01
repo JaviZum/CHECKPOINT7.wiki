@@ -23,7 +23,7 @@ El navegador entiende directamente el código que le introducimos, sin importarn
 
  `let numero = 12345;`
 
- `var deci = 13,47;`
+ `var deci = 13.47;`
 
 * -**Cadena**. Almacena caracteres en su interior; puede estar compuesto por caracteres o números, pero siempre dentro de una cadena de texto o string.
 
@@ -62,7 +62,7 @@ Como muestra, una aplicación que estoy creando de ligue para el barrio:
 
 ```
 let persona = {
-nombre: ‘MariLoli’, #Defino el objeto persona, en el que añado su nombre, edad, y si esta casada o no.
+nombre: ‘MariLoli’, /*Defino el objeto persona, en el que añado su nombre, edad, y si esta casada o no.*/
 edad: 30,
 estadoMarital: false
 };
@@ -70,16 +70,16 @@ estadoMarital: false
 
 * -**Funciones**. Un bloque de código, con sus variables, que al ser llamado se ejecuta y nos devuelve un resultado.
 
-```function sumar(a, b) { #Esta función nos sumará 2 números a y b, y nos devolverá la suma de 
-ambos.
+```function sumar(a, b) { /*Esta función nos sumará 2 números a y b, y nos devolverá la suma de 
+ambos.*/
 return a + b; 
 }```
 
 * -**Símbolos**. Tipología de dato única e inmutable. Además a la hora de mostrar en pantalla van precedidos por el identificador Symbol, lo cual puede ser útil por ejemplo para establecer marcas en un código y utilizarlo para depurado del mismo.
 
-```const id = Symbol(‘identificador único’); #Asignamos a id el nombre identificador único.
+```const id = Symbol(‘identificador único’); //Asignamos a id el nombre identificador único.
 console.log(id); 
-Output: Symbol(identificador único) #Lo mostramos en pantalla. Nótese que antes del identificador nos muestra la etiqueta Symbol.
+Output: Symbol(identificador único) /*Lo mostramos en pantalla. Nótese que antes del identificador nos muestra la etiqueta Symbol.*/
 ```
 
 
@@ -114,31 +114,31 @@ En el enunciado habla de las 3 funciones de JavaScript; hay muchísimos métodos
 Muy útil para innumerables tareas, como pudiera ser en un editor de texto conocer el número total de caracteres.
 
 ```const cadena = “Hola mundo”;
-console.log(cadena.length); #Nos dará el número total de caracteres (incluidos espacios en blanco) que conforman la constante cadena. (10)
+console.log(cadena.length); /*Nos dará el número total de caracteres (incluidos espacios en blanco) que conforman la constante cadena. (10)*/
 ```
 
 - charAt: Nos devuelve el caracter que está en una posición determinada dentro de la cadena de caracteres a la que hagamos referencia. Hay que tener en cuenta que la posición 0 nos indica el primer caracter de la cadena.
 
 ```const cadena = “Hola mundo”;
-console.log(cadena.charAt(1)); #Nos va a devolver el caracter “o”, que es el que ocupa la posición 1 en el string “Hola mundo”..
+console.log(cadena.charAt(1)); /*Nos va a devolver el caracter “o”, que es el que ocupa la posición 1 en el string “Hola mundo”..*/
 ```
 
 - indexOf: Nos devuelve la posición en la que se encuentra la cadena que le hemos introducido y que estamos buscando. Útil en editores de texto para buscar un contenido determinado.
 
 ```const cadena = “Hola mundo”;
-console.log(cadena.indexOf(“mundo”)); #Buscamos la cadena mundo. A través de este recurso nos indica que mundo figura en la posición 5. Siempre hay que tener en cuenta que partimos del índice 0.
+console.log(cadena.indexOf(“mundo”)); /*Buscamos la cadena mundo. A través de este recurso nos indica que mundo figura en la posición 5. Siempre hay que tener en cuenta que partimos del índice 0.*/
 ```
 
 - **substring**: Nos devolverá el resto de la cadena a partir de una posición que le indiquemos.
 
 ```const cadena = “Hola mundo”;
-console.log(cadena.substring(5)); #Nos devuelve el string que alberga cadena a partir de la posición 5. “mundo”.
+console.log(cadena.substring(5)); /*Nos devuelve el string que alberga cadena a partir de la posición 5. “mundo”.*/
 ```
 
 - slice: Un método muy versátil y potente. Nos devuelve la cadena de caracteres a partir del punto que le indiquemos. También podríamos indicarle un punto de inicio y un punto final para que nos muestre el texto que hay en ese intervalo. Podemos también jugar con puntos finales negativos, indicándole así al recurso que iniciará el conteo por el final; se acompaña ejemplo..
 
 ```const cadena = “Hola mundo”;
-console.log(cadena.slice(5)); #Nos muestra el contenido de la const cadena a partir de la posición 5. “mundo”.
+console.log(cadena.slice(5)); /*Nos muestra el contenido de la const cadena a partir de la posición 5. “mundo”.*/
 ```
 
 ```const cadena = “Hola mundo”;
