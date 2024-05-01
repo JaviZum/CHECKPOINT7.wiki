@@ -2,7 +2,7 @@
 
 #### **¿Qué diferencia a Javascript de cualquier otro lenguaje de programación?**
 
-######Es el único lenguaje de programación que nos permite programar directamente en el cliente web del navegador. Se dice que utiliza un lenguaje interpretado. Quiere decir esto que se va ejecutando el código a medida que se va introduciendo, sin necesidad de programas para compilar el código y hacerlo ejecutable.
+####Es el único lenguaje de programación que nos permite programar directamente en el cliente web del navegador. Se dice que utiliza un lenguaje interpretado. Quiere decir esto que se va ejecutando el código a medida que se va introduciendo, sin necesidad de programas para compilar el código y hacerlo ejecutable.
 No importa el sistema operativo que utilicemos, pues como hemos dicho, sus únicas necesidades son una conexión a internet y el propio navegador.
 
 El navegador entiende directamente el código que le introducimos, sin importarnos el trabajar en windows, linux, mac, etc; entre sus características también están:
@@ -32,14 +32,14 @@ El navegador entiende directamente el código que le introducimos, sin importarn
 * -**Booleanos**. Sólo pueden albergar uno de los dos valores: Verdadero o Falso.
 Si la función, variable, sentencia, condicional, etc se cumple es True, de lo contrario el valor es False.
 
-```let esDiaLaboral = true; #Se asigna el valor Verdadero a esDiaLaboral.
-let tieneVacaciones = false; #Se asigna Falso a tieneVacaciones.
+```let esDiaLaboral = true; //Se asigna el valor Verdadero a esDiaLaboral.
+let tieneVacaciones = false; //Se asigna Falso a tieneVacaciones.
 
 if (esDiaLaboral && !tieneVacaciones) { #Si se cumple que es día laboral y que no es festivo, 
 imprimirá en consola, de lo contrario entiende que son vacaciones, y nos muestra el mensaje ”Disfruta tus vacaciones!”.
 console.log(“Debes ir a trabajar”);
 } 
-else { # “Debes ir a trabajar”
+else { //“Debes ir a trabajar”
 console.log(“¡Disfruta tus vacaciones!”);
 }```
 
@@ -102,27 +102,28 @@ Un listado de todas ellas se puede chequear en el siguiente enlace:
 
 En el enunciado habla de las 3 funciones de JavaScript; hay muchísimos métodos relacionados con String; a continuación acompaña un resumen de las variantes más utilizadas:
 
-length: Cuenta los caracteres que conforman el string, y nos da el número total de ellos.
+- length: Cuenta los caracteres que conforman el string, y nos da el número total de ellos.
 Muy útil para innumerables tareas, como pudiera ser en un editor de texto conocer el número total de caracteres.
 
 ```const cadena = “Hola mundo”;
 console.log(cadena.length); Nos dará el número total de caracteres (incluidos espacios en blanco) que conforman la constante cadena. (10)```
 
-charAt: Nos devuelve el caracter que está en una posición determinada dentro de la cadena de caracteres a la que hagamos referencia. Hay que tener en cuenta que la posición 0 nos indica el primer caracter de la cadena.
+- charAt: Nos devuelve el caracter que está en una posición determinada dentro de la cadena de caracteres a la que hagamos referencia. Hay que tener en cuenta que la posición 0 nos indica el primer caracter de la cadena.
 
 ```const cadena = “Hola mundo”;
 console.log(cadena.charAt(1)); //Nos va a devolver el caracter “o”, que es el que ocupa la posición 1 en el string “Hola mundo”..```
 
-indexOf: Nos devuelve la posición en la que se encuentra la cadena que le hemos introducido y que estamos buscando. Útil en editores de texto para buscar un contenido determinado.
+- indexOf: Nos devuelve la posición en la que se encuentra la cadena que le hemos introducido y que estamos buscando. Útil en editores de texto para buscar un contenido determinado.
+
 ```const cadena = “Hola mundo”;
 console.log(cadena.indexOf(“mundo”)); Buscamos la cadena mundo. A través de este recurso nos indica que mundo figura en la posición 5. Siempre hay que tener en cuenta que partimos del índice 0.```
 
-substring: Nos devolverá el resto de la cadena a partir de una posición que le indiquemos.
+- **substring**: Nos devolverá el resto de la cadena a partir de una posición que le indiquemos.
 
 ```const cadena = “Hola mundo”;
 console.log(cadena.substring(5)); Nos devuelve el string que alberga cadena a partir de la posición 5. “mundo”.```
 
-slice: Un método muy versátil y potente. Nos devuelve la cadena de caracteres a partir del punto que le indiquemos. También podríamos indicarle un punto de inicio y un punto final para que nos muestre el texto que hay en ese intervalo. Podemos también jugar con puntos finales negativos, indicándole así al recurso que iniciará el conteo por el final; se acompaña ejemplo..
+- slice: Un método muy versátil y potente. Nos devuelve la cadena de caracteres a partir del punto que le indiquemos. También podríamos indicarle un punto de inicio y un punto final para que nos muestre el texto que hay en ese intervalo. Podemos también jugar con puntos finales negativos, indicándole así al recurso que iniciará el conteo por el final; se acompaña ejemplo..
 
 const cadena = “Hola mundo”;
 console.log(cadena.slice(5)); //Nos muestra el contenido de la const cadena a partir de la posición 5. “mundo”.
@@ -135,25 +136,25 @@ to UpperCase: Convierte toda la cadena a mayúsculas.
 const cadena = “Hola mundo”;
 console.log(cadena.toUpperCase()); //Nos dará como resultado “HOLA MUNDO”.
 
-toLowerCase: Convierte toda la cadena a minúsculas.
+- toLowerCase: Convierte toda la cadena a minúsculas.
 
 const cadena = “Hola mundo”;
-console.log(cadena.toLowerCase()); //Nos convierte cadena a minúsculas. “hola mundo”.
+console.log(cadena.toLowerCase()); //Nos convierte cadena a minúsculas. “hola mundo”.```
 
-trim: Le limpia la paja a un texto, eliminando todos los espacios vacíos que no tengan sentido en la cadena de caracteres.
+- trim: Le limpia la paja a un texto, eliminando todos los espacios vacíos que no tengan sentido en la cadena de caracteres.
 
-const cadena = “ Hola mundo “;
-console.log(cadena.trim()); //Elimina los espacios vacíos previos a Hola así como también los espacios vacíos tras mundo. “Hola mundo”.
+```const cadena = “ Hola mundo “;
+console.log(cadena.trim()); //Elimina los espacios vacíos previos a Hola así como también los espacios vacíos tras mundo. “Hola mundo”.```
 
-replace: Sustituye una cadena de caracteres por otra que le indiquemos.
+- replace: Sustituye una cadena de caracteres por otra que le indiquemos.
 
-const cadena = “Hola mundo”;
-console.log(cadena.replace(“mundo”, “amigo”)); //Cambiamos “mundo” por “amigo”. La cadena resultante que nos dará la consola será: ”Hola amigo”.
+```const cadena = “Hola mundo”;
+console.log(cadena.replace(“mundo”, “amigo”)); //Cambiamos “mundo” por “amigo”. La cadena resultante que nos dará la consola será: ”Hola amigo”.```
 
-split: Divide el contenido de cadena, utilizando como divisor el caracter que le incluyamos en el argumento (colocado entre comillas y paréntesis). Podría ser útil para separar frases separadas por puntos, segregar clave-objeto de diccionarios, etc.
+- split: Divide el contenido de cadena, utilizando como divisor el caracter que le incluyamos en el argumento (colocado entre comillas y paréntesis). Podría ser útil para separar frases separadas por puntos, segregar clave-objeto de diccionarios, etc.
 
-const cadena = “Hola,mundo”;
-console.log(cadena.split(“,”)); //Le adjuntamos el separador “,” y a partir de ahí, nos dividirá el texto cada vez que encuentre una coma. Así, el resultado será: [“Hola”, “mundo”]
+```const cadena = “Hola,mundo”;
+console.log(cadena.split(“,”)); #Le adjuntamos el separador “,” y a partir de ahí, nos dividirá el texto cada vez que encuentre una coma. Así, el resultado será: [“Hola”, “mundo”]```
 
 # **¿Qué es un condicional?**
 
