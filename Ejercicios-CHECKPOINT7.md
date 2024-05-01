@@ -291,7 +291,7 @@ En caso de que no se cumpla, se ejecutará **else**, con el mensaje "decena no e
 
 Dentro de la casuística de la programación de los condicionales, puede haber diferentes versiones de código. Un listado de los mismos se presenta a continuación:
 
-- **Condición simple: Como hemos visto antes en la estructura del código condicional, tras haber asignado un valor a una variable, vamos a compararla con la condición primera (if). En el caso de que edad sea mayor o igual a 18, nos devolverá el mensaje "Eres mayor de edad".
+- **Condición simple**: Como hemos visto antes en la estructura del código condicional, tras haber asignado un valor a una variable, vamos a compararla con la condición primera (if). En el caso de que edad sea mayor o igual a 18, nos devolverá el mensaje "Eres mayor de edad".
 Si esa primera comparación no se cumple, saltará al siguiente condicional (else).
 La interpretación de else es "en el caso de que no se cumpla (True) la anterior condición, ejecuta el código que aparece dentro de else"; que sería devolver el mensaje "Eres menor de edad".
 
@@ -305,7 +305,7 @@ if (edad >= 18) {
 }
 ```
 
-- **Condición con múltiples casos: Se utilizan todos los condicionales (**if, else, else if**) en un mismo ejemplo. Consultamos acerca de la variable hora; en el primer condicional (if) se compara la hora con las 12, en caso de que hora sea menor, nos da el mensaje "Buenos días".
+- **Condición con múltiples casos**: Se utilizan todos los condicionales (**if, else, else if**) en un mismo ejemplo. Consultamos acerca de la variable hora; en el primer condicional (if) se compara la hora con las 12, en caso de que hora sea menor, nos da el mensaje "Buenos días".
 Si no se cumple esa primera premisa, salta a la siguiente (else if), si hora es menor que 18 nos ejecutará el mensaje "Buenas tardes".
 Finalmente, en el caso de que ninguna de las condiciones previas se hayan cumplido, se interpretará else como "Ya que no se han cumplido las anteriores" imprime "Buenas noches".
 
@@ -320,7 +320,7 @@ if (hora < 12) {
     console.log("Buenas noches");
 }
 ```
-- **Condición con operador ternario: Toda la estructura condicional complementada en la misma línea. Se recomienda su uso en sintáxis sincellas, pues de lo contrario tiene a complicarse su interpretación, dejando de ser una ventaja su implementación.
+- **Condición con operador ternario**: Toda la estructura condicional complementada en la misma línea. Se recomienda su uso en sintáxis sincellas, pues de lo contrario tiene a complicarse su interpretación, dejando de ser una ventaja su implementación.
 Se acompaña una descripción más exhaustiva en este mismo ejercicio en una pregunta dedicada a los operadores ternarios.
 
 ```
@@ -329,7 +329,7 @@ let mensaje = esDiaLaboral ? "Debes ir a trabajar" : "Puedes descansar en casa";
 console.log(mensaje);
 ```
 
-- **Condición con múltiples condiciones: Usamos los diferentes tipos de condicionales en el mismo código. If (si se cumple tal condición), else if (en el caso de que no se haya cumplido la primera condición, y se cumpla en esta línea de código) y else (en el caso de que ninguna de las condiciones previas se haya cumplido, ejecuta el código que sigue).
+- **Condición con múltiples condiciones**: Usamos los diferentes tipos de condicionales en el mismo código. If (si se cumple tal condición), else if (en el caso de que no se haya cumplido la primera condición, y se cumpla en esta línea de código) y else (en el caso de que ninguna de las condiciones previas se haya cumplido, ejecuta el código que sigue).
 
 ```
 let dia = "Lunes";
@@ -343,22 +343,27 @@ if (dia === "Lunes" || dia === "Martes") {
 }
 ```
 
-Se plantea a continuación otro ejemplo de código en el que se implementan los 3 tipos diferentes de condicionales.
+Se plantea a continuación otro ejemplo de código en el que se implementan los 3 tipos diferentes de condicionales. Adjunto la explicación al mismo de forma separada, para que aparezca más limpio el código y sea más facil interpretarlo:
 
-```let edad = 86; //Establecemos un valor para el concepto edad.
+```
+/*Establecemos un valor para el concepto edad.
+Primer condicional. Si (if) la edad es mejor de 18, ejecutará el código que acompaña seguidamente, e imprimirá “Eres una persona menor de edad (niñ@ o joven)”.
+En caso de que no se cumpla la anterior condición, saltará a esta línea (else if) . Si se cumple que edad está comprendida entre 18 y 65 años, se ejecutará el código que le sigue, imprimiendo en pantalla “Eres una persona de mediana de edad (Adulta)”
+Si ninguna de los condicionales anteriores se cumplen, este último (else) ejecutará el código que tenga inmediatamente después de él. Por ello imprimirá: “Eres una persona mayor”.*/
 
-if (edad < 18) { /*Primer condicional. Si (if) la edad es mejor de 18, ejecutará el código que acompaña seguidamente, e imprimirá.*/
+let edad = 86; 
+
+if (edad < 18) { 
 console.log(“Eres una persona menor de edad (niñ@ o joven)”); 
-//“Eres una persona menor de edad (niñ@ o joven)”
 }
-else if (edad >= 18 && edad < 65) { /*En caso de que (else if) no se cumpla la anterior condición, saltará a esta línea. Si se cumple que edad está comprendida entre 18 y 65 años, se ejecutará el código que le sigue, imprimiendo en pantalla “Eres una persona de mediana de edad (Adulta)”*/
+
+else if (edad >= 18 && edad < 65) { 
 console.log(“Eres una persona de mediana de edad (Adulta)”); 
 } 
 
 else {
 console.log(“Eres una persona mayor”);
 } 
-/*Si ninguna de los condicionales anteriores se cumplen, este último else ejecutará el código que tenga inmediatamente después de él. Por ello imprimirá: “Eres una persona mayor”.*/
 ```
 
 # **Qué es un operador ternario?**
