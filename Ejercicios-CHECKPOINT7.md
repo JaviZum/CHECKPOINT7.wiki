@@ -53,16 +53,17 @@ console.log(“¡Disfruta tus vacaciones!”);
 * -**Indefinidos**. Es un dato que nos va a dar habitualmente cuando llamamos a un contenido que todavía no ha sido asignado. En tal caso, la respuesta a la hora de consultar su valor sera “Undefined”.
 
 ```let x; //Creamos x, pero no le hemos asignado ningún valor.
-console.log(x); # Output: undefined. /*Al tratar de mostrar el valor de x en consola, nos indica 
-que no se ha definido ningún valor para x.*/
+console.log(x); # Output: undefined. 
+/*Al tratar de mostrar el valor de x en consola, nos indica que no se ha definido ningún valor para x.*/
 ```
 * -**Objetos**. Son un grupo de datos o funciones encapsulados dentro de un conjunto. Este conjunto funciona como un todo, aunque a pesar de ello podemos extraer partes de ese objeto de forma individual. Es uno de los datos más versátiles de JavaScript.
 De éste viene su calificativo de Programación Orientada a Objetos.
 Como muestra, una aplicación que estoy creando de ligue para el barrio:
 
 ```
+/*Defino el objeto persona, en el que añado su nombre, edad, y si esta casada o no.*/
 let persona = {
-nombre: ‘MariLoli’, /*Defino el objeto persona, en el que añado su nombre, edad, y si esta casada o no.*/
+nombre: ‘MariLoli’, 
 edad: 30,
 estadoMarital: false
 };
@@ -70,8 +71,9 @@ estadoMarital: false
 
 * -**Funciones**. Un bloque de código, con sus variables, que al ser llamado se ejecuta y nos devuelve un resultado.
 
-```function sumar(a, b) { 
+```
 //Esta función nos sumará 2 números a y b, y nos devolverá la suma de ambos.
+function sumar(a, b) { 
 return a + b; 
 }
 ```
