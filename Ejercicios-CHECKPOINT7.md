@@ -1,6 +1,6 @@
-# **CHECKPOINT 7**
+### **CHECKPOINT 7**
 
-## **¿Qué diferencia a Javascript de cualquier otro lenguaje de programación?**
+#### **¿Qué diferencia a Javascript de cualquier otro lenguaje de programación?**
 
 Es el único lenguaje de programación que nos permite programar directamente en el cliente web del navegador. Se dice que utiliza un lenguaje interpretado. Quiere decir esto que se va ejecutando el código a medida que se va introduciendo, sin necesidad de programas para compilar el código y hacerlo ejecutable.
 No importa el sistema operativo que utilicemos, pues como hemos dicho, sus únicas necesidades son una conexión a internet y el propio navegador.
@@ -65,23 +65,23 @@ estadoMarital: false
 
 * -Funciones. Un bloque de código, con sus variables, que al ser llamado se ejecuta y nos devuelve un resultado.
 
- function sumar(a, b) { #Esta función nos sumará 2 números a y b, y nos devolverá la suma de 
+ ```function sumar(a, b) { #Esta función nos sumará 2 números a y b, y nos devolverá la suma de 
  ambos.
  return a + b; 
- }
+ }```
 
 * -Símbolos. Tipología de dato única e inmutable. Además a la hora de mostrar en pantalla van precedidos por el identificador Symbol, lo cual puede ser útil por ejemplo para establecer marcas en un código y utilizarlo para depurado del mismo.
 
-`const id = Symbol(‘identificador único’);` #Asignamos a id el nombre identificador único.
-`console.log(id);` 
-`Output: Symbol(identificador único)` #Lo mostramos en pantalla. Nótese que antes del identificador nos muestra la etiqueta Symbol.
+```const id = Symbol(‘identificador único’); #Asignamos a id el nombre identificador único.
+console.log(id); 
+Output: Symbol(identificador único) #Lo mostramos en pantalla. Nótese que antes del identificador nos muestra la etiqueta Symbol.```
 
 
 * -Matrices. Conjunto de una serie de datos, caracterizados por estar envueltos por sendos corchetes, separados por comas.
-let array = [“rojo”, “verde”, “azul”];
+`let array = [“rojo”, “verde”, “azul”];
 
 No tiene porqué ser un conjunto de textos, sino que también podríamos verlo así:
-let array2 = [12, 36, 97];
+`let array2 = [12, 36, 97];`
 
 A tener en cuenta siempre que, debido a la flexibilidad del propio lenguaje Javascript, el dato  asignado puede variar con el tiempo, pasando de un string a un numérico, o un booleano.
 Sirva el siguiente ejemplo como muestra:
@@ -97,30 +97,29 @@ Así, existirán funciones que nos permitan conocer la longitud de la cadena de 
 
 Existen innumerables funciones de string que se dedican a estas tareas, pero aquí señalaremos las principales.
 Un listado de todas ellas se puede chequear en el siguiente enlace:
-https://www.w3schools.com/jsref/jsref_obj_string.asp
+[Enlace listado funciones string](https://www.w3schools.com/jsref/jsref_obj_string.asp)
 
 En el enunciado habla de las 3 funciones de JavaScript; hay muchísimos métodos relacionados con String; a continuación acompaña un resumen de las variantes más utilizadas:
 
 length: Cuenta los caracteres que conforman el string, y nos da el número total de ellos.
 Muy útil para innumerables tareas, como pudiera ser en un editor de texto conocer el número total de caracteres.
 
-const cadena = “Hola mundo”;
-console.log(cadena.length); //Nos dará el número total de caracteres (incluidos espacios en blanco) que conforman la constante cadena. (10)
+```const cadena = “Hola mundo”;
+console.log(cadena.length); Nos dará el número total de caracteres (incluidos espacios en blanco) que conforman la constante cadena. (10)```
 
 charAt: Nos devuelve el caracter que está en una posición determinada dentro de la cadena de caracteres a la que hagamos referencia. Hay que tener en cuenta que la posición 0 nos indica el primer caracter de la cadena.
 
-const cadena = “Hola mundo”;
-console.log(cadena.charAt(1)); //Nos va a devolver el caracter “o”, que es el que ocupa la posición 1 en el string “Hola mundo”..
+```const cadena = “Hola mundo”;
+console.log(cadena.charAt(1)); //Nos va a devolver el caracter “o”, que es el que ocupa la posición 1 en el string “Hola mundo”..```
 
 indexOf: Nos devuelve la posición en la que se encuentra la cadena que le hemos introducido y que estamos buscando. Útil en editores de texto para buscar un contenido determinado.
-
-const cadena = “Hola mundo”;
-console.log(cadena.indexOf(“mundo”)); //Buscamos la cadena mundo. A través de este recurso nos indica que mundo figura en la posición 5. Siempre hay que tener en cuenta que partimos del índice 0.
+```const cadena = “Hola mundo”;
+console.log(cadena.indexOf(“mundo”)); Buscamos la cadena mundo. A través de este recurso nos indica que mundo figura en la posición 5. Siempre hay que tener en cuenta que partimos del índice 0.```
 
 substring: Nos devolverá el resto de la cadena a partir de una posición que le indiquemos.
 
-const cadena = “Hola mundo”;
-console.log(cadena.substring(5)); //Nos devuelve el string que alberga cadena a partir de la posición 5. “mundo”.
+```const cadena = “Hola mundo”;
+console.log(cadena.substring(5)); Nos devuelve el string que alberga cadena a partir de la posición 5. “mundo”.```
 
 slice: Un método muy versátil y potente. Nos devuelve la cadena de caracteres a partir del punto que le indiquemos. También podríamos indicarle un punto de inicio y un punto final para que nos muestre el texto que hay en ese intervalo. Podemos también jugar con puntos finales negativos, indicándole así al recurso que iniciará el conteo por el final; se acompaña ejemplo..
 
