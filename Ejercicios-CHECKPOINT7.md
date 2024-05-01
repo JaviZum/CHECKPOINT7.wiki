@@ -60,7 +60,8 @@ console.log(x); # Output: undefined. Al tratar de mostrar el valor de x en conso
 De éste viene su calificativo de Programación Orientada a Objetos.
 Como muestra, una aplicación que estoy creando de ligue para el barrio:
 
-```let persona = {
+```
+let persona = {
 nombre: ‘MariLoli’, #Defino el objeto persona, en el que añado su nombre, edad, y si esta casada o no.
 edad: 30,
 estadoMarital: false
@@ -69,22 +70,25 @@ estadoMarital: false
 
 * -**Funciones**. Un bloque de código, con sus variables, que al ser llamado se ejecuta y nos devuelve un resultado.
 
- ```function sumar(a, b) { #Esta función nos sumará 2 números a y b, y nos devolverá la suma de 
- ambos.
- return a + b; 
- }```
+```function sumar(a, b) { #Esta función nos sumará 2 números a y b, y nos devolverá la suma de 
+ambos.
+return a + b; 
+}```
 
 * -**Símbolos**. Tipología de dato única e inmutable. Además a la hora de mostrar en pantalla van precedidos por el identificador Symbol, lo cual puede ser útil por ejemplo para establecer marcas en un código y utilizarlo para depurado del mismo.
 
 ```const id = Symbol(‘identificador único’); #Asignamos a id el nombre identificador único.
 console.log(id); 
-Output: Symbol(identificador único) #Lo mostramos en pantalla. Nótese que antes del identificador nos muestra la etiqueta Symbol.```
+Output: Symbol(identificador único) #Lo mostramos en pantalla. Nótese que antes del identificador nos muestra la etiqueta Symbol.
+```
 
 
 * -**Matrices**. Conjunto de una serie de datos, caracterizados por estar envueltos por sendos corchetes, separados por comas.
+
 `let array = [“rojo”, “verde”, “azul”];
 
 No tiene porqué ser un conjunto de textos, sino que también podríamos verlo así:
+
 `let array2 = [12, 36, 97];`
 
 A tener en cuenta siempre que, debido a la flexibilidad del propio lenguaje Javascript, el dato  asignado puede variar con el tiempo, pasando de un string a un numérico, o un booleano.
@@ -92,7 +96,8 @@ Sirva el siguiente ejemplo como muestra:
 
 ```let x = “hola que hase”;
 let x = 3.141592653;
-let x = True;```
+let x = True;
+```
 
 # **¿Cuáles son las tres funciones de String en JS?**
 
@@ -109,22 +114,26 @@ En el enunciado habla de las 3 funciones de JavaScript; hay muchísimos métodos
 Muy útil para innumerables tareas, como pudiera ser en un editor de texto conocer el número total de caracteres.
 
 ```const cadena = “Hola mundo”;
-console.log(cadena.length); Nos dará el número total de caracteres (incluidos espacios en blanco) que conforman la constante cadena. (10)```
+console.log(cadena.length); #Nos dará el número total de caracteres (incluidos espacios en blanco) que conforman la constante cadena. (10)
+```
 
 - charAt: Nos devuelve el caracter que está en una posición determinada dentro de la cadena de caracteres a la que hagamos referencia. Hay que tener en cuenta que la posición 0 nos indica el primer caracter de la cadena.
 
 ```const cadena = “Hola mundo”;
-console.log(cadena.charAt(1)); //Nos va a devolver el caracter “o”, que es el que ocupa la posición 1 en el string “Hola mundo”..```
+console.log(cadena.charAt(1)); #Nos va a devolver el caracter “o”, que es el que ocupa la posición 1 en el string “Hola mundo”..
+```
 
 - indexOf: Nos devuelve la posición en la que se encuentra la cadena que le hemos introducido y que estamos buscando. Útil en editores de texto para buscar un contenido determinado.
 
 ```const cadena = “Hola mundo”;
-console.log(cadena.indexOf(“mundo”)); Buscamos la cadena mundo. A través de este recurso nos indica que mundo figura en la posición 5. Siempre hay que tener en cuenta que partimos del índice 0.```
+console.log(cadena.indexOf(“mundo”)); #Buscamos la cadena mundo. A través de este recurso nos indica que mundo figura en la posición 5. Siempre hay que tener en cuenta que partimos del índice 0.
+```
 
 - **substring**: Nos devolverá el resto de la cadena a partir de una posición que le indiquemos.
 
 ```const cadena = “Hola mundo”;
-console.log(cadena.substring(5)); Nos devuelve el string que alberga cadena a partir de la posición 5. “mundo”.```
+console.log(cadena.substring(5)); #Nos devuelve el string que alberga cadena a partir de la posición 5. “mundo”.
+```
 
 - slice: Un método muy versátil y potente. Nos devuelve la cadena de caracteres a partir del punto que le indiquemos. También podríamos indicarle un punto de inicio y un punto final para que nos muestre el texto que hay en ese intervalo. Podemos también jugar con puntos finales negativos, indicándole así al recurso que iniciará el conteo por el final; se acompaña ejemplo..
 
@@ -150,13 +159,13 @@ console.log(cadena.toLowerCase()); //Nos convierte cadena a minúsculas. “hola
 - trim: Le limpia la paja a un texto, eliminando todos los espacios vacíos que no tengan sentido en la cadena de caracteres.
 
 ```const cadena = “ Hola mundo “;
-console.log(cadena.trim()); //Elimina los espacios vacíos previos a Hola así como también los espacios vacíos tras mundo. “Hola mundo”.
+console.log(cadena.trim()); #Elimina los espacios vacíos previos a Hola así como también los espacios vacíos tras mundo. “Hola mundo”.
 ```
 
 - replace: Sustituye una cadena de caracteres por otra que le indiquemos.
 
 ```const cadena = “Hola mundo”;
-console.log(cadena.replace(“mundo”, “amigo”)); //Cambiamos “mundo” por “amigo”. La cadena resultante que nos dará la consola será: ”Hola amigo”.
+console.log(cadena.replace(“mundo”, “amigo”)); #Cambiamos “mundo” por “amigo”. La cadena resultante que nos dará la consola será: ”Hola amigo”.
 ```
 
 - split: Divide el contenido de cadena, utilizando como divisor el caracter que le incluyamos en el argumento (colocado entre comillas y paréntesis). Podría ser útil para separar frases separadas por puntos, segregar clave-objeto de diccionarios, etc.
@@ -191,25 +200,28 @@ console.log(“Eres una persona mayor”);
 Es una forma especial de declarar un condicional, en el cual están incluidas tanto la condición, como las opciones de que ésta sea verdadera o falsa con sus respectivas ejecuciones de código en cada una de ellas.
 
 La estructura es:
-
+```
 variable [a > b] ? “a es mayor que b” : “b es mayor que a”;
+``` 
 
 Un ejemplo sería este:
 
-const edad = 20;
+```const edad = 20;
 const mensaje = edad >= 18 ? “Eres mayor de edad” : “Eres menor de edad”;
-//La constante mensaje tomará el valor que resulte de evaluar si edad es mayor o igual a 20. En este caso, mensaje almacenará “Eres mayor de edad”
+#La constante mensaje tomará el valor que resulte de evaluar si edad es mayor o igual a 20. En este caso, mensaje almacenará “Eres mayor de edad”
 console.log(mensaje); // Muestra “Eres mayor de edad”
+```
 
 Tiene la ventaja que, en una sola línea y de un vistazo, se puede interpretar la labor que hace, ahorrándo código, resultando sumamente legible, conciso y útil.
 
 Se pueden concatenar más condicionales, pero a medida que vayamos alargando la sentencia, iremos restando la legibilidad de la misma. Otro ejemplo:
 
-let edad = 8;
+```let edad = 8;
 var mensaje = edad>=20 ? “Tienes 20 ó más años” : (edad >=10 ? “Tienes entre 19 y 10 años” : “Tienes menos de 10 años”);
-//Hace una primera evaluación de la edad, como 8 < 20, pasa al siguiente condicional, pero como no se cumple 8 <=10, pasa a asignar a mensaje el texto “Tienes menos de 10 años”.
+#Hace una primera evaluación de la edad, como 8 < 20, pasa al siguiente condicional, pero como no se cumple 8 <=10, pasa a asignar a mensaje el texto “Tienes menos de 10 años”.
 console.log(mensaje); //Muestra el mensaje “Tienes menos de 10 años”
-
+```
+ 
 # **¿Cuál es la diferencia entre una declaración de función y una expresión de función?**
 
 + Expresión de función: Se le llama expresión de función cuando definimos una función como una asignación de una variable, un argumento de función o como parte de una expresión más amplia.
