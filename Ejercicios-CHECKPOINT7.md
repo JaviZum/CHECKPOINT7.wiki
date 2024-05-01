@@ -186,7 +186,164 @@ Un condicional es una herramienta que nos permite la programación, para elegir/
 
 Si se cumplen las condiciones que le indiquemos, se podrá ejecutar una serie de comandos/sentencias que nosotros programaremos; si no se cumplen, el código seguirá probando los condicionales, hasta encontrar uno que satisfaga la condición y ejecute el código que albergue.
 
-Existe una serie limitada de condicionales, aunque basicamente todos comparten la misma estructura de sintáxis. Se listan a continuación, y se pone un ejemplo al respecto, que engloba los principales.:
+Existe una serie limitada de condicionales, aunque basicamente todos comparten la misma estructura de sintáxis, como la que se acompaña en el siguiente código.
+
+```
+if (condición) {
+    // Código a ejecutar si la condición es verdadera
+} else {
+    // Código a ejecutar si la condición es falsa
+}
+```
+La expresión **if** evalúa la condición especificada entre paréntesis. 
+Si la condición es verdadera (**True**), se ejecuta el bloque de código dentro del primer conjunto de llaves { }.
+Si la condición es falsa (**False**), el bloque de código dentro del **else** (si está presente) se ejecutará.
+Puedes tener múltiples condicionales anidados utilizando **else if**.
+
+Un complemento que lleva aparejado el uso de los condiciones son los comparadores. Éstos son unas partículas que nos permiten afinar las comparaciones a fin de que el cumplimiento de los condicionales sean lo más precisos posibles. Figuran normalmente en el inicio de la estructura del 
+condicional, y debido a su número aportaré un ejemplo de algunos, mostrando su funcionamiento:
+
++ Igualdad (==): Compara si dos valores son iguales, convirtiendo los tipos de datos según sea necesario.
+
+```
+let x = 10;
+if (x == 10) {
+    console.log("x es igual a 10");
+}
+```
+
++ Igualdad estricta (===): Compara si dos valores son iguales sin realizar conversión de tipos. Los valores deben tener el mismo tipo de dato y el mismo valor.
+
+```
+let x = 10;
+if (x === 10) {
+    console.log("x es igual a 10");
+}
+```
++ Distinto (!=): Compara si dos valores no son iguales, convirtiendo los tipos de datos según sea necesario.
+
+```
+let x = 10;
+if (x != 5) {
+    console.log("x no es igual a 5");
+}
+```
+
++ Distinto estricto (!==): Compara si dos valores no son iguales sin realizar conversión de tipos. Los valores deben tener el mismo tipo de dato o el mismo valor.
+
+```
+let x = 10;
+if (x !== "10") {
+    console.log("x no es igual a '10'");
+}
+```
+
++ Mayor que (>): Compara si un valor es mayor que otro.
+
+```
+let x = 10;
+if (x > 5) {
+    console.log("x es mayor que 5");
+}
+```
+
++ Menor que (<): Compara si un valor es menor que otro.
+
+```
+let x = 10;
+if (x < 15) {
+    console.log("x es menor que 15");
+}
+```
+
++ Mayor o igual que (>=): Compara si un valor es mayor o igual que otro.
+```
+let x = 10;
+if (x >= 10) {
+    console.log("x es mayor o igual que 10");
+}
+```
+
++ Menor o igual que (<=): Compara si un valor es menor o igual que otro.
+```
+let x = 10;
+if (x <= 20) {
+    console.log("x es menor o igual que 20");
+}
+```
++ Operador concatenador: Reseñar también un operador que funciona como una particula para concatenar condiciones. Gracias a él se puede hacer una serie de varias comparaciones en la misma linea, y siempre que no sean demasiadas el código se leerá/interpretará de forma asequible.
+
+```
+let decena = 10;
+let cinco = 5;
+let veintena = 20;
+
+if (decena > cinco && decena < veintena) {
+    console.log("decena está entre cinco y veintena");
+} else {
+    console.log("decena no está entre cinco y veintena");
+}
+```
+En este caso el condicional **if** tendrá que cumplir que decena sea mayor que cinco Y también que decena esa menor que veintena. En el caso de que así sea, podrá ejecutar la línea de código propia del if, mostrando en pantalla ""decena está entre cinco y veintena".
+
+En caso de que no se cumpla, se ejecutará **else**, con el mensaje "decena no está entre cinco y veintena".
+
+
+Dentro de la casuística de la programación de los condicionales, puede haber diferentes versiones de código. Un listado de los mismos se presenta a continuación:
+
+- **Condición simple: Como hemos visto antes en la estructura del código condicional, tras haber asignado un valor a una variable, vamos a compararla con la condición primera (if). En el caso de que edad sea mayor o igual a 18, nos devolverá el mensaje "Eres mayor de edad".
+Si esa primera comparación no se cumple, saltará al siguiente condicional (else).
+La interpretación de else es "en el caso de que no se cumpla (True) la anterior condición, ejecuta el código que aparece dentro de else"; que sería devolver el mensaje "Eres menor de edad".
+
+```
+let edad = 18;
+
+if (edad >= 18) {
+    console.log("Eres mayor de edad");
+} else {
+    console.log("Eres menor de edad");
+}
+```
+
+- **Condición con múltiples casos: Se utilizan todos los condicionales (**if, else, else if**) en un mismo ejemplo. Consultamos acerca de la variable hora; en el primer condicional (if) se compara la hora con las 12, en caso de que hora sea menor, nos da el mensaje "Buenos días".
+Si no se cumple esa primera premisa, salta a la siguiente (else if), si hora es menor que 18 nos ejecutará el mensaje "Buenas tardes".
+Finalmente, en el caso de que ninguna de las condiciones previas se hayan cumplido, se interpretará else como "Ya que no se han cumplido las anteriores" imprime "Buenas noches".
+
+```
+let hora = 14;
+
+if (hora < 12) {
+    console.log("Buenos días");
+} else if (hora < 18) {
+    console.log("Buenas tardes");
+} else {
+    console.log("Buenas noches");
+}
+```
+- **Condición con operador ternario: Toda la estructura condicional complementada en la misma línea. Se recomienda su uso en sintáxis sincellas, pues de lo contrario tiene a complicarse su interpretación, dejando de ser una ventaja su implementación.
+Se acompaña una descripción más exhaustiva en este mismo ejercicio en una pregunta dedicada a los operadores ternarios.
+
+```
+let esDiaLaboral = true;
+let mensaje = esDiaLaboral ? "Debes ir a trabajar" : "Puedes descansar en casa";
+console.log(mensaje);
+```
+
+- **Condición con múltiples condiciones: Usamos los diferentes tipos de condicionales en el mismo código. If (si se cumple tal condición), else if (en el caso de que no se haya cumplido la primera condición, y se cumpla en esta línea de código) y else (en el caso de que ninguna de las condiciones previas se haya cumplido, ejecuta el código que sigue).
+
+```
+let dia = "Lunes";
+
+if (dia === "Lunes" || dia === "Martes") {
+    console.log("Es el inicio de la semana");
+} else if (dia === "Viernes") {
+    console.log("Es casi fin de semana");
+} else {
+    console.log("Es un día normal");
+}
+```
+
+Se plantea a continuación otro ejemplo de código en el que se implementan los 3 tipos diferentes de condicionales.
 
 ```let edad = 86; //Establecemos un valor para el concepto edad.
 
@@ -203,6 +360,7 @@ console.log(“Eres una persona mayor”);
 } 
 /*Si ninguna de los condicionales anteriores se cumplen, este último else ejecutará el código que tenga inmediatamente después de él. Por ello imprimirá: “Eres una persona mayor”.*/
 ```
+
 # **Qué es un operador ternario?**
 
 Es una forma especial de declarar un condicional, en el cual están incluidas tanto la condición, como las opciones de que ésta sea verdadera o falsa con sus respectivas ejecuciones de código en cada una de ellas.
