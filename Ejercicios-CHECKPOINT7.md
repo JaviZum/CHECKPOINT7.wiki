@@ -224,15 +224,17 @@ console.log(mensaje); //Muestra el mensaje “Tienes menos de 10 años”
  
 # **¿Cuál es la diferencia entre una declaración de función y una expresión de función?**
 
-+ Expresión de función: Se le llama expresión de función cuando definimos una función como una asignación de una variable, un argumento de función o como parte de una expresión más amplia.
+- Expresión de función: Se le llama expresión de función cuando definimos una función como una asignación de una variable, un argumento de función o como parte de una expresión más amplia.
 
-```const resta = function(a, b) { #Esta expresión de función viene definida por estar siendo asignada a la constante resta.
+```
+const resta = function(a, b) { #Esta expresión de función viene definida por estar siendo asignada a la constante resta.
 return a - b; 
 };
 ```
-+ Declaracion de función: Siempre que se inicia la creación de la función con function seguida de un nombre y unos argumentos. Significará además que la función creada podrá ser invocada incluso antes de que se defina en el código, algo que con una expresión de función nos generaría un error.
+- Declaracion de función: Siempre que se inicia la creación de la función con function seguida de un nombre y unos argumentos. Significará además que la función creada podrá ser invocada incluso antes de que se defina en el código, algo que con una expresión de función nos generaría un error.
 
-```function suma(a, b) { //Se cumple que creamos la función con function, seguida de un nombre, y unos argumentos. que nos devolverá en este caso ambos argumentos sumados.
+```
+function suma(a, b) { #Se cumple que creamos la función con function, seguida de un nombre, y unos argumentos. que nos devolverá en este caso ambos argumentos sumados.
 return a + b; 
 } 
 ```
