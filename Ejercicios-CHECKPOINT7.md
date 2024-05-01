@@ -208,8 +208,10 @@ Un ejemplo sería este:
 
 ```const edad = 20;
 const mensaje = edad >= 18 ? “Eres mayor de edad” : “Eres menor de edad”;
-#La constante mensaje tomará el valor que resulte de evaluar si edad es mayor o igual a 20. En este caso, mensaje almacenará “Eres mayor de edad”
-console.log(mensaje); // Muestra “Eres mayor de edad”
+#La constante mensaje tomará el valor que resulte de evaluar si edad es mayor o igual a 20. 
+En este caso, mensaje almacenará “Eres mayor de edad”
+console.log(mensaje); 
+// Muestra “Eres mayor de edad”
 ```
 
 Tiene la ventaja que, en una sola línea y de un vistazo, se puede interpretar la labor que hace, ahorrándo código, resultando sumamente legible, conciso y útil.
@@ -227,14 +229,16 @@ console.log(mensaje); //Muestra el mensaje “Tienes menos de 10 años”
 - Expresión de función: Se le llama expresión de función cuando definimos una función como una asignación de una variable, un argumento de función o como parte de una expresión más amplia.
 
 ```
-const resta = function(a, b) { #Esta expresión de función viene definida por estar siendo asignada a la constante resta.
+const resta = function(a, b) { 
+#Esta expresión de función viene definida por estar siendo asignada a la constante resta.
 return a - b; 
 };
 ```
 - Declaracion de función: Siempre que se inicia la creación de la función con function seguida de un nombre y unos argumentos. Significará además que la función creada podrá ser invocada incluso antes de que se defina en el código, algo que con una expresión de función nos generaría un error.
 
 ```
-function suma(a, b) { #Se cumple que creamos la función con function, seguida de un nombre, y unos argumentos. que nos devolverá en este caso ambos argumentos sumados.
+function suma(a, b) { 
+#Se cumple que creamos la función con function, seguida de un nombre, y unos argumentos. que nos devolverá en este caso ambos argumentos sumados.
 return a + b; 
 } 
 ```
@@ -259,7 +263,8 @@ Este ejemplo ilustraría lo que estamos comentando:
 
 ```#Estamos introduciendo código en el navegador en el contexto de ámbito global, sin ejecutar ningún tipo de función, y haciendo referencia a this.
 
-console.log(this === window); #Nos da como resultado True, haciendo ver que this, en ese entorno, equivale/es igual a la propia ventana/navegador en el que estamos trabajando.
+console.log(this === window); #Nos da como resultado True, haciendo ver que this, 
+en ese entorno, equivale/es igual a la propia ventana/navegador en el que estamos trabajando.
 ```
 
 This es un camaleón cuyo color/significado/valor va a depender siempre del entorno que le rodee en el momento en que se le llama.
