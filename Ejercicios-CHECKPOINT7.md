@@ -85,7 +85,7 @@ Output: Symbol(identificador único) #Lo mostramos en pantalla. Nótese que ante
 
 * -**Matrices**. Conjunto de una serie de datos, caracterizados por estar envueltos por sendos corchetes, separados por comas.
 
-`let array = [“rojo”, “verde”, “azul”];
+`let array = [“rojo”, “verde”, “azul”];`
 
 No tiene porqué ser un conjunto de textos, sino que también podríamos verlo así:
 
