@@ -102,6 +102,9 @@ let x = 3.141592653;
 let x = True;
 ```
 
+A continuación se muestra en una imagen de la significativa variedad de tipología de datos que acepta el lenguaje de programación JavaScript.
+![Tipología datos JS](https://www.aprenderaprogramar.com/images/stories/Cursos/CU011/CU01112E_1.png)
+
 # **¿Cuáles son las tres funciones de String en JS?**
 
 Las funciones de String se refiere a todas aquellas funciones o métodos que están relacionados con la modificación de cadenas de caracteres en la programación.
