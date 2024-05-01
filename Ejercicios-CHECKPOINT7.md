@@ -40,9 +40,10 @@ Si la función, variable, sentencia, condicional, etc se cumple es True, de lo c
    ”Disfruta tus vacaciones!”.
    console.log(“Debes ir a trabajar”);
    } 
-   else { //“Debes ir a trabajar”
+   else { #“Debes ir a trabajar”
    console.log(“¡Disfruta tus vacaciones!”);
-   }```
+   }
+```
 
 
 * -**Nulos**. Pueden existir momentos en los cuales necesitamos que el valor asignado a una variable, sea nulo. Para ello contamos con este tipo de dato.
