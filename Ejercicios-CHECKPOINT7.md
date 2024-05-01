@@ -1,21 +1,21 @@
 ### **CHECKPOINT 7**
 
-#### **¿Qué diferencia a Javascript de cualquier otro lenguaje de programación?**
+# **¿Qué diferencia a Javascript de cualquier otro lenguaje de programación?**
 
 Es el único lenguaje de programación que nos permite programar directamente en el cliente web del navegador. Se dice que utiliza un lenguaje interpretado. Quiere decir esto que se va ejecutando el código a medida que se va introduciendo, sin necesidad de programas para compilar el código y hacerlo ejecutable.
 No importa el sistema operativo que utilicemos, pues como hemos dicho, sus únicas necesidades son una conexión a internet y el propio navegador.
 
 El navegador entiende directamente el código que le introducimos, sin importarnos el trabajar en windows, linux, mac, etc; entre sus características también están:
 
-* -**Lenguaje de programación orientado a objetos**. Nos permite tratar cada objeto de forma “encapsulada”, permitiéndonos una mejor organización, tener código más ordenado y mayor facilidad para interpretarlo gracias a su sintáxis.
+- **Lenguaje de programación orientado a objetos**. Nos permite tratar cada objeto de forma “encapsulada”, permitiéndonos una mejor organización, tener código más ordenado y mayor facilidad para interpretarlo gracias a su sintáxis.
 
-* -**Gran número de APis creadas** para funciones tan habituales como pagos seguros en pasarelas, motores de búsqueda, redes sociales, etc…
+- **Gran número de APis creadas** para funciones tan habituales como pagos seguros en pasarelas, motores de búsqueda, redes sociales, etc…
 
-* -**Cantidad ingente de librerías y de frameworks**, que han ido enriqueciendo y haciendo más grande la figura de este lenguaje; facilitando el crear aplicaciones gracias a todo el trabajo de la comunidad programadora ha desarrollado previamente.
+- **Cantidad ingente de librerías y de frameworks**, que han ido enriqueciendo y haciendo más grande la figura de este lenguaje; facilitando el crear aplicaciones gracias a todo el trabajo de la comunidad programadora ha desarrollado previamente.
 
-* -**Asincronía**. Ya que se ejecuta de manera secuencial, y para superar ese cuello de botella en cuanto a velocidad de ejecución, permite lanzar varios procesos a la vez, permitiendo que esta multitarea compense esa desventaja inicial de la ejecución de código línea a línea.
+- **Asincronía**. Ya que se ejecuta de manera secuencial, y para superar ese cuello de botella en cuanto a velocidad de ejecución, permite lanzar varios procesos a la vez, permitiendo que esta multitarea compense esa desventaja inicial de la ejecución de código línea a línea.
 
-* -**Amigable con bases de datos** tanto SQL como no SQL.
+- **Amigable con bases de datos** tanto SQL como no SQL.
 
 # **¿Cuáles son algunos tipos de datos JS?**
 
@@ -46,17 +46,17 @@ console.log(“¡Disfruta tus vacaciones!”);
 ```
 
 
-* -**Nulos**. Pueden existir momentos en los cuales necesitamos que el valor asignado a una variable, sea nulo. Para ello contamos con este tipo de dato.
+- **Nulos**. Pueden existir momentos en los cuales necesitamos que el valor asignado a una variable, sea nulo. Para ello contamos con este tipo de dato.
 
 `let valorNulo = null;`
 
-* -**Indefinidos**. Es un dato que nos va a dar habitualmente cuando llamamos a un contenido que todavía no ha sido asignado. En tal caso, la respuesta a la hora de consultar su valor sera “Undefined”.
+- **Indefinidos**. Es un dato que nos va a dar habitualmente cuando llamamos a un contenido que todavía no ha sido asignado. En tal caso, la respuesta a la hora de consultar su valor sera “Undefined”.
 
 ```let x; //Creamos x, pero no le hemos asignado ningún valor.
 console.log(x);
 /*Salida: undefined. Al tratar de mostrar el valor de x en consola, nos indica que no se ha definido ningún valor para x.*/
 ```
-* -**Objetos**. Son un grupo de datos o funciones encapsulados dentro de un conjunto. Este conjunto funciona como un todo, aunque a pesar de ello podemos extraer partes de ese objeto de forma individual. Es uno de los datos más versátiles de JavaScript.
+- **Objetos**. Son un grupo de datos o funciones encapsulados dentro de un conjunto. Este conjunto funciona como un todo, aunque a pesar de ello podemos extraer partes de ese objeto de forma individual. Es uno de los datos más versátiles de JavaScript.
 De éste viene su calificativo de Programación Orientada a Objetos.
 Como muestra, una aplicación que estoy creando de ligue para el barrio:
 
@@ -69,7 +69,7 @@ estadoMarital: false
 };
 ```
 
-* -**Funciones**. Un bloque de código, con sus variables, que al ser llamado se ejecuta y nos devuelve un resultado.
+- **Funciones**. Un bloque de código, con sus variables, que al ser llamado se ejecuta y nos devuelve un resultado.
 
 ```
 //Esta función nos sumará 2 números a y b, y nos devolverá la suma de ambos.
@@ -78,7 +78,7 @@ return a + b;
 }
 ```
 
-* -**Símbolos**. Tipología de dato única e inmutable. Además a la hora de mostrar en pantalla van precedidos por el identificador Symbol, lo cual puede ser útil por ejemplo para establecer marcas en un código y utilizarlo para depurado del mismo.
+- **Símbolos**. Tipología de dato única e inmutable. Además a la hora de mostrar en pantalla van precedidos por el identificador Symbol, lo cual puede ser útil por ejemplo para establecer marcas en un código y utilizarlo para depurado del mismo.
 
 ```const id = Symbol(‘identificador único’); //Asignamos a id el nombre identificador único.
 console.log(id); 
@@ -86,7 +86,7 @@ Output: Symbol(identificador único) /*Lo mostramos en pantalla. Nótese que ant
 ```
 
 
-* -**Matrices**. Conjunto de una serie de datos, caracterizados por estar envueltos por sendos corchetes, separados por comas.
+- **Matrices**. Conjunto de una serie de datos, caracterizados por estar envueltos por sendos corchetes, separados por comas.
 
 `let array = [“rojo”, “verde”, “azul”];`
 
